@@ -1,0 +1,39 @@
+{
+  "name": "Reaction & Memory Game",
+  "short_name": "ReactionGame",
+  "description": "Test your reflexes and memory skills",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#1a2a6c",
+  "theme_color": "#4a6bff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["game", "education", "entertainment"],
+  "shortcuts": [
+    {
+      "name": "Single Player",
+      "short_name": "Reflex Test",
+      "description": "Test your reaction speed",
+      "url": "/?mode=single"
+    },
+    {
+      "name": "Memory Challenge",
+      "short_name": "Memory",
+      "description": "Test your memory skills",
+      "url": "/?mode=memory"
+    }
+  ]
+}
